@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "app.py", "use": "@vercel/python" }
+  ],
+  "routes": [
+    { "src": "/", "dest": "/Index.html" },
+    { "src": "/(.*\\.(?:css|js|png|jpg|svg|json|html))", "dest": "/$1" },
+    { "src": "/connect", "dest": "/app.py" },
+    { "src": "/start_trading", "dest": "/app.py" },
+    { "src": "/stop_trading", "dest": "/app.py" },
+    { "src": "/status", "dest": "/app.py" },
+    { "src": "/load_settings", "dest": "/app.py" },
+    { "src": "/disconnect", "dest": "/app.py" },
+    { "src": "/restart", "dest": "/app.py" }
+  ]
+}
